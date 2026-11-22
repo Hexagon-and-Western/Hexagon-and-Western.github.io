@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BNMR — Bremerton Northern Model Railroad | Kitsap Mall</title>
+    <meta name="description"
+        content="Bremerton Northern Model Railroad (BNMR) — A model railroad club with multiple layouts at multiple scales inside the Kitsap Mall in Silverdale, WA." />
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="bg-background text-foreground antialiased">
+    <div class="min-h-screen bg-background flex flex-col">
+        <header class="sticky top-0 z-50 bg-[hsl(var(--bnmr-header))] border-b border-primary/30">
+            <div class="h-1 w-full bg-primary"></div>
+            <div class="container mx-auto px-4">
+                <div class="flex h-16 items-center justify-between">
+                    <a class="flex items-center gap-3 shrink min-w-0" href="#home" data-discover="true"><img
+                            alt="BNMR — Bremerton Northern Model Railroad"
+                            class="block h-auto max-h-10 md:max-h-12 w-auto max-w-[200px] object-contain self-center"
+                            src="assets/images/Gemini_Generated_Image_oi6cuooi6cuooi6c.jpg" /></a>
+                    <nav class="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+                        <a class="px-3 py-2 text-sm font-medium tracking-wide transition-colors duration-150 text-primary border-b-2 border-primary"
+                            href="#home" data-discover="true">Home</a><a
+                            class="px-3 py-2 text-sm font-medium tracking-wide transition-colors duration-150 text-foreground/80 hover:text-primary border-b-2 border-transparent hover:border-primary/50"
+                            href="#about" data-discover="true">About</a><a
+                            class="px-3 py-2 text-sm font-medium tracking-wide transition-colors duration-150 text-foreground/80 hover:text-primary border-b-2 border-transparent hover:border-primary/50"
+                            href="#gallery" data-discover="true">Gallery</a><a
+                            class="px-3 py-2 text-sm font-medium tracking-wide transition-colors duration-150 text-foreground/80 hover:text-primary border-b-2 border-transparent hover:border-primary/50"
+                            href="#events" data-discover="true">Events</a><a
+                            class="px-3 py-2 text-sm font-medium tracking-wide transition-colors duration-150 text-foreground/80 hover:text-primary border-b-2 border-transparent hover:border-primary/50"
+                            href="#membership" data-discover="true">Membership</a><a
+                            class="px-3 py-2 text-sm font-medium tracking-wide transition-colors duration-150 text-foreground/80 hover:text-primary border-b-2 border-transparent hover:border-primary/50"
+                            href="#contact" data-discover="true">Contact</a>
+                    </nav>
+                    <div class="flex items-center gap-3">
+                        <a class="hidden md:inline-flex items-center gap-2 px-4 py-2 bg-primary text-primary-foreground text-sm font-bold tracking-wide hover:bg-primary/90 transition-colors duration-150"
+                            href="#membership" data-discover="true"><svg xmlns="http://www.w3.org/2000/svg" width="14"
+                                height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tram-front">
+                                <rect width="16" height="16" x="4" y="3" rx="2"></rect>
+                                <path d="M4 11h16"></path>
+                                <path d="M12 3v8"></path>
+                                <path d="m8 19-2 3"></path>
+                                <path d="m18 22-2-3"></path>
+                                <path d="M8 15h.01"></path>
+                                <path d="M16 15h.01"></path>
+                            </svg>Join the Club</a><button
+                            class="lg:hidden p-2 text-foreground hover:text-primary transition-colors"
+                            aria-label="Toggle menu">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-menu">
+                                <line x1="4" x2="20" y1="12" y2="12"></line>
+                                <line x1="4" x2="20" y1="6" y2="6"></line>
+                                <line x1="4" x2="20" y1="18" y2="18"></line>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div id="mobile-menu"
+                class="hidden lg:hidden border-t border-primary/20 bg-[hsl(var(--bnmr-header))] px-4 py-4 space-y-3">
+                <nav class="flex flex-col gap-3">
+                    <a href="#home"
+                        class="text-sm font-medium text-foreground hover:text-primary transition-colors">Home</a>
+                    <a href="#about"
+                        class="text-sm font-medium text-foreground hover:text-primary transition-colors">About</a>
+                    <a href="#gallery"
+                        class="text-sm font-medium text-foreground hover:text-primary transition-colors">Gallery</a>
+                    <a href="#events"
+                        class="text-sm font-medium text-foreground hover:text-primary transition-colors">Events</a>
+                    <a href="#membership"
+                        class="text-sm font-medium text-foreground hover:text-primary transition-colors">Membership</a>
+                    <a href="#contact"
+                        class="text-sm font-medium text-foreground hover:text-primary transition-colors">Contact</a>
+                </nav>
+                <a href="#membership"
+                    class="inline-flex w-full items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors">Join
+                    the Club</a>
+            </div>
+        </header>
+        <main>
+            <section id="home" class="relative min-h-[90vh] flex flex-col justify-end overflow-hidden">
+                <img alt="BNSF locomotive freight train" class="absolute inset-0 w-full h-full object-cover"
+                    loading="eager" fetchpriority="high" src="assets/images/hero.webp" />
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20 pointer-events-none">
+                </div>
+                <div class="absolute inset-0 pointer-events-none" style="
+              background: linear-gradient(
+                105deg,
+                transparent 60%,
+                hsl(var(--bnmr-stripe) / 0.15) 60%,
+                hsl(var(--bnmr-stripe) / 0.15) 62%,
+                transparent 62%
+              );
+            "></div>
+                <div class="relative container mx-auto px-4 pb-0">
+                    <div class="max-w-3xl pb-16">
+                        <p class="text-primary text-sm font-bold tracking-widest uppercase mb-3"
+                            style="white-space: pre-line; opacity: 1; transform: none">
+                            Kitsap Peninsula's Premier Model Railroad Club
+                        </p>
+                        <h1 class="text-white text-5xl md:text-7xl lg:text-8xl leading-none mb-4" style="
+                  white-space: pre-line;
+                  font-family: var(--font-heading);
+                  opacity: 1;
+                  transform: none;
+                ">
+                            Bremerton Northern Model Railroad
+                        </h1>
+                        <p class="text-white/80 text-lg md:text-xl max-w-xl mb-8 leading-relaxed"
+                            style="white-space: pre-line; opacity: 1; transform: none">
+                            Multiple Layouts at Multiple Scales — open to all ages and skill
+                            levels in the Kitsap Mall.
+                        </p>
+                        <div class="flex flex-wrap gap-4" style="opacity: 1; transform: none">
+                            <a class="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-bold tracking-wide hover:bg-primary/90 transition-colors duration-150"
+                                href="#membership" data-discover="true"><svg xmlns="http://www.w3.org/2000/svg"
+                                    width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-tram-front">
+                                    <rect width="16" height="16" x="4" y="3" rx="2"></rect>
+                                    <path d="M4 11h16"></path>
+                                    <path d="M12 3v8"></path>
+                                    <path d="m8 19-2 3"></path>
+                                    <path d="m18 22-2-3"></path>
+                                    <path d="M8 15h.01"></path>
+                                    <path d="M16 15h.01"></path>
+                                </svg>Join the Club</a><a
+                                class="inline-flex items-center gap-2 px-6 py-3 border-2 border-white/60 text-white font-bold tracking-wide hover:border-primary hover:text-primary transition-colors duration-150"
+                                href="#gallery" data-discover="true">See Our Layouts<svg
+                                    xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-arrow-right">
+                                    <path d="M5 12h14"></path>
+                                    <path d="m12 5 7 7-7 7"></path>
+                                </svg></a>
+                        </div>
+                    </div>
+                    <div class="border-t border-white/20 bg-black/60 backdrop-blur-sm"
+                        style="opacity: 1; transform: none">
+                        <div class="bnmr-hero-stats">
+                            <div class="px-6 py-5 flex flex-col justify-center gap-1 border-r border-white/10">
+                                <span class="bnmr-hero-stats-value text-primary text-3xl md:text-4xl"
+                                    style="font-family: var(--font-heading);">50+</span><span
+                                    class="text-white/60 text-xs font-medium tracking-widest uppercase whitespace-nowrap">Years
+                                    Running</span>
+                            </div>
+                            <div class="px-6 py-5 flex flex-col justify-center gap-1 md:border-r border-white/10">
+                                <span class="bnmr-hero-stats-value text-primary text-3xl md:text-4xl"
+                                    style="font-family: var(--font-heading);">40+</span><span
+                                    class="text-white/60 text-xs font-medium tracking-widest uppercase whitespace-nowrap">Current
+                                    Members</span>
+                            </div>
+                            <div class="px-6 py-5 flex flex-col justify-center gap-1 border-r border-white/10">
+                                <span class="bnmr-hero-stats-value text-primary text-3xl md:text-4xl"
+                                    style="font-family: var(--font-heading);">O ⸭ HO ⸭ S ⸭ N</span><span
+                                    class="text-white/60 text-xs font-medium tracking-widest uppercase whitespace-nowrap">Scales</span>
+                            </div>
+                            <div class="px-6 py-5 flex flex-col justify-center gap-1">
+                                <span class="bnmr-hero-stats-value bnmr-hero-stats-layouts text-primary" Modular,
+                                    Free-moN, T-Trak, Hex-Trak &amp; more</span><span
+                                        class="text-white/60 text-xs font-medium tracking-widest uppercase whitespace-nowrap">Layouts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="h-2 w-full bg-primary"></div>
+            <section id="about" class="py-xxl bg-[hsl(var(--bnmr-surface-dark))]">
+                <div class="container mx-auto px-4">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                        <div>
+                            <p class="text-primary text-xs font-bold tracking-widest uppercase mb-3" style="
+                    white-space: pre-line;
+                    opacity: 0;
+                    transform: translateY(28px);
+                  ">
+                                About BNMR
+                            </p>
+                            <h2 class="text-foreground text-4xl md:text-5xl leading-tight mb-6" style="
+                    white-space: pre-line;
+                    font-family: var(--font-heading);
+                    opacity: 0;
+                    transform: translateY(28px);
+                  ">
+                                Where the BNSF Comes Alive in Miniature
+                            </h2>
+                            <p class="text-foreground/70 text-base leading-relaxed mb-4" style="
+                    white-space: pre-line;
+                    opacity: 0;
+                    transform: translateY(28px);
+                  ">
+                                Founded in late 1972 and chartered in February 1973, the
+                                Bremerton Northern Model Railroad (BNMR) club has been sharing
+                                the craft of model railroading on the Kitsap Peninsula for
+                                over 50 years. Our permanent clubhouse at Kitsap Mall features
+                                multiple operating layouts, including our 1950–1960s HO Scale
+                                Kitsap Western division with (~337 ft of track), Kids HO layout, an S scale layout,
+                                our newly rebuilt O scale layout, NTRAK-standard N Scale
+                                division, periodic displays by our Free-moN division and our Table-Top division
+                                showcasing T-Trak, Hex-Trak, and Circus table top modules.
+                            </p>
+                            <p class="text-foreground/70 text-base leading-relaxed mb-4" style="
+                    white-space: pre-line;
+                    opacity: 0;
+                    transform: translateY(28px);
+                  ">
+                                As a 100% National Model Railroad Association (NMRA) member
+                                club, we welcome hobbyists of all ages and skill levels.
+                                We host public open houses every
+                                Thursday&nbspand&nbspSaturday&nbsp(12:00&nbspPM&nbsp–&nbsp4:00&nbspPM),
+                                and dedicate 100% of donations from our first two open houses each month to
+                                local Kitsap&nbspCounty food banks.
+                            </p>
+                            <div class="mt-8 flex flex-col gap-3">
+                                <div class="flex items-start gap-3 border-l-2 border-primary pl-4"
+                                    style="opacity: 0; transform: translateY(28px)">
+                                    <div>
+                                        <p class="text-foreground font-bold text-sm" style="white-space: pre-line">
+                                            50+ Years &amp; NMRA
+                                        </p>
+                                        <p class="text-foreground/60 text-sm" style="white-space: pre-line">
+                                            Chartered in Feb 1973 · 100% NMRA member club
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3 border-l-2 border-primary pl-4"
+                                    style="opacity: 0; transform: translateY(28px)">
+                                    <div>
+                                        <p class="text-foreground font-bold text-sm" style="white-space: pre-line">
+                                            All Ages Welcome
+                                        </p>
+                                        <p class="text-foreground/60 text-sm" style="white-space: pre-line">
+                                            From kids to seasoned veterans and MMR
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3 border-l-2 border-primary pl-4"
+                                    style="opacity: 0; transform: translateY(28px)">
+                                    <div>
+                                        <p class="text-foreground font-bold text-sm" style="white-space: pre-line">
+                                            Kitsap Mall
+                                        </p>
+                                        <p class="text-foreground/60 text-sm" style="white-space: pre-line">
+                                            Across from H&amp;M · Thu &amp; Sat, 12–4 PM
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="relative" style="opacity: 0; transform: translateX(30px)">
+                            <div class="relative overflow-hidden">
+                                <img alt="Model railroad club members at the layout"
+                                    class="w-full h-80 lg:h-[480px] object-cover" loading="lazy"
+                                    src="assets/images/about-photo.webp" />
+                                <div class="absolute bottom-0 left-0 w-16 h-16 bg-primary"></div>
+                                <div class="absolute bottom-0 left-0 w-14 h-14 bg-[hsl(var(--bnmr-surface-dark))]">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="relative h-10 bg-[hsl(var(--bnmr-surface-dark))] overflow-hidden">
+                <div class="absolute inset-0" style="
+              background: repeating-linear-gradient(
+                105deg,
+                hsl(var(--bnmr-stripe)) 0px,
+                hsl(var(--bnmr-stripe)) 20px,
+                transparent 20px,
+                transparent 40px
+              );
+              opacity: 0.25;
+            "></div>
+            </div>
+            <section id="events" class="py-xxl bg-background">
+                <div class="container mx-auto px-4">
+                    <div class="mb-10">
+                        <p class="text-primary text-xs font-bold tracking-widest uppercase mb-2" style="
+                  white-space: pre-line;
+                  opacity: 0;
+                  transform: translateY(28px);
+                ">
+                            Upcoming Events
+                        </p>
+                        <h2 class="text-foreground text-4xl md:text-5xl" style="
+                  white-space: pre-line;
+                  font-family: var(--font-heading);
+                  opacity: 0;
+                  transform: translateY(28px);
+                ">
+                            Come See Us in Action
+                        </h2>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="group bg-card border border-border hover:border-primary/50 transition-all duration-200 hover:-translate-y-1 overflow-hidden"
+                            style="opacity: 0; transform: translateY(28px)">
+                            <div class="bg-primary px-5 py-4 flex items-baseline gap-2">
+                                <span class="text-primary-foreground text-4xl leading-none" style="
+                      white-space: pre-line;
+                      font-family: var(--font-heading);
+                    ">THU &amp; SAT</span><span
+                                    class="text-primary-foreground/80 text-sm font-bold tracking-widest uppercase"
+                                    style="white-space: pre-line">WEEKLY</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="text-foreground font-bold text-lg mb-2" style="white-space: pre-line">
+                                    Public Open House
+                                </h3>
+                                <p class="text-foreground/60 text-sm leading-relaxed mb-4"
+                                    style="white-space: pre-line">
+                                    Watch trains run on our multi-scale layouts! Open to the
+                                    public Thursdays &amp; Saturdays, 12:00 PM – 4:00 PM. Group
+                                    tours available via president@bnmrr.org.
+                                </p>
+                                <div class="flex items-center gap-1.5 text-foreground/50 text-xs">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-map-pin text-primary">
+                                        <path
+                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                        </path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg><span style="white-space: pre-line">Kitsap Mall, Silverdale WA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group bg-card border border-border hover:border-primary/50 transition-all duration-200 hover:-translate-y-1 overflow-hidden"
+                            style="opacity: 0; transform: translateY(28px)">
+                            <div class="bg-primary px-5 py-4 flex items-baseline gap-2">
+                                <span class="text-primary-foreground text-4xl leading-none" style="
+                      white-space: pre-line;
+                      font-family: var(--font-heading);
+                    ">2ND SAT</span><span
+                                    class="text-primary-foreground/80 text-sm font-bold tracking-widest uppercase"
+                                    style="white-space: pre-line">10:00 AM</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="text-foreground font-bold text-lg mb-2" style="white-space: pre-line">
+                                    Monthly Social Gathering
+                                </h3>
+                                <p class="text-foreground/60 text-sm leading-relaxed mb-4"
+                                    style="white-space: pre-line">
+                                    Monthly club social gathering at the clubhouse — meet
+                                    members, talk trains, and learn about the club. Anyone
+                                    interested is welcome to attend.
+                                </p>
+                                <div class="flex items-center gap-1.5 text-foreground/50 text-xs">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-map-pin text-primary">
+                                        <path
+                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                        </path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg><span style="white-space: pre-line">Kitsap Mall, Silverdale WA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group bg-card border border-border hover:border-primary/50 transition-all duration-200 hover:-translate-y-1 overflow-hidden"
+                            style="opacity: 0; transform: translateY(28px)">
+                            <div class="bg-primary px-5 py-4 flex items-baseline gap-2">
+                                <span class="text-primary-foreground text-4xl leading-none" style="
+                      white-space: pre-line;
+                      font-family: var(--font-heading);
+                    ">LAST SAT</span><span
+                                    class="text-primary-foreground/80 text-sm font-bold tracking-widest uppercase"
+                                    style="white-space: pre-line">10:00 AM</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="text-foreground font-bold text-lg mb-2" style="white-space: pre-line">
+                                    Club Board Meeting
+                                </h3>
+                                <p class="text-foreground/60 text-sm leading-relaxed mb-4"
+                                    style="white-space: pre-line">
+                                    Monthly board meeting at the Kitsap Mall clubhouse covering
+                                    club operations, layout projects, and upcoming events.
+                                </p>
+                                <div class="flex items-center gap-1.5 text-foreground/50 text-xs">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-map-pin text-primary">
+                                        <path
+                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                        </path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg><span style="white-space: pre-line">Kitsap Mall, Silverdale WA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8" style="opacity: 0">
+                        <a class="inline-flex items-center gap-2 text-primary font-bold text-sm tracking-wide hover:gap-3 transition-all duration-150"
+                            href="#events" data-discover="true">View all events<svg xmlns="http://www.w3.org/2000/svg"
+                                width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="lucide lucide-chevron-right">
+                                <path d="m9 18 6-6-6-6"></path>
+                            </svg></a>
+                    </div>
+                </div>
+            </section>
+            <section id="gallery" class="py-xxl bg-[hsl(var(--bnmr-surface-dark))]">
+                <div class="container mx-auto px-4">
+                    <div class="mb-10">
+                        <p class="text-primary text-xs font-bold tracking-widest uppercase mb-2" style="
+                  white-space: pre-line;
+                  opacity: 0;
+                  transform: translateY(28px);
+                ">
+                            The Layouts
+                        </p>
+                        <h2 class="text-foreground text-4xl md:text-5xl" style="
+                  white-space: pre-line;
+                  font-family: var(--font-heading);
+                  opacity: 0;
+                  transform: translateY(28px);
+                ">
+                            See What We've Built
+                        </h2>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                        <div class="group relative overflow-hidden" style="opacity: 0; transform: translateY(28px)">
+                            <img alt="HO scale model railroad layout with detailed scenery"
+                                class="w-full h-56 md:h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+                                loading="lazy" src="assets/images/layout-1.jpg" />
+                            <div
+                                class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors duration-300 pointer-events-none">
+                            </div>
+                        </div>
+                        <div class="group relative overflow-hidden" style="opacity: 0; transform: translateY(28px)">
+                            <img alt="Model train rolling stock close-up"
+                                class="w-full h-56 md:h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+                                loading="lazy" src="assets/images/layout-2.jpg" />
+                            <div
+                                class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors duration-300 pointer-events-none">
+                            </div>
+                        </div>
+                        <div class="group relative overflow-hidden" style="opacity: 0; transform: translateY(28px)">
+                            <img alt="Miniature railroad town and track scenery"
+                                class="w-full h-56 md:h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+                                loading="lazy" src="assets/images/layout-3.jpg" />
+                            <div
+                                class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors duration-300 pointer-events-none">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8" style="opacity: 0">
+                        <a class="inline-flex items-center gap-2 text-primary font-bold text-sm tracking-wide hover:gap-3 transition-all duration-150"
+                            href="#gallery" data-discover="true">View full gallery<svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-chevron-right">
+                                <path d="m9 18 6-6-6-6"></path>
+                            </svg></a>
+                    </div>
+                </div>
+            </section>
+            <section id="membership" class="relative overflow-hidden bg-[hsl(var(--bnmr-header))]">
+                <img alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-20"
+                    loading="lazy" src="assets/images/membership-bg.jpg" />
+                <div class="absolute inset-0 pointer-events-none" style="
+              background: linear-gradient(
+                105deg,
+                hsl(var(--bnmr-stripe) / 0.12) 0%,
+                hsl(var(--bnmr-stripe) / 0.12) 40%,
+                transparent 40%
+              );
+            "></div>
+                <div class="absolute left-0 top-0 bottom-0 w-2 bg-primary"></div>
+                <div class="relative container mx-auto px-4 py-xxl">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                        <div>
+                            <p class="text-primary text-xs font-bold tracking-widest uppercase mb-3" style="
+                    white-space: pre-line;
+                    opacity: 0;
+                    transform: translateY(28px);
+                  ">
+                                Membership
+                            </p>
+                            <h2 class="text-foreground text-4xl md:text-6xl leading-tight mb-6" style="
+                    white-space: pre-line;
+                    font-family: var(--font-heading);
+                    opacity: 0;
+                    transform: translateY(28px);
+                  ">
+                                All Aboard — Join the BNMR
+                            </h2>
+                            <p class="text-foreground/70 text-base leading-relaxed mb-8 max-w-md" style="
+                    white-space: pre-line;
+                    opacity: 0;
+                    transform: translateY(28px);
+                  ">
+                                BNMR is a 100% NMRA member club open to anyone with a passion
+                                for model railroading. New members begin with a 9-month
+                                probationary period using an NMRA Rail Pass (~$20, handled
+                                through the club) before transitioning to full regular
+                                membership. Members also enjoy access to the clubhouse during
+                                normal mall hours.
+                            </p>
+                            <div style="opacity: 0; transform: translateY(28px)">
+                                <a class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-bold text-lg tracking-wide hover:bg-primary/90 transition-colors duration-150"
+                                    href="#membership" data-discover="true"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-tram-front">
+                                        <rect width="16" height="16" x="4" y="3" rx="2"></rect>
+                                        <path d="M4 11h16"></path>
+                                        <path d="M12 3v8"></path>
+                                        <path d="m8 19-2 3"></path>
+                                        <path d="m18 22-2-3"></path>
+                                        <path d="M8 15h.01"></path>
+                                        <path d="M16 15h.01"></path>
+                                    </svg>Become a Member</a>
+                            </div>
+                        </div>
+                        <div class="hidden lg:flex flex-col gap-6" style="opacity: 0; transform: translateX(30px)">
+                            <!-- 1. The Hook -->
+                            <div class="flex items-start gap-4 border-l-2 border-primary/40 pl-5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-tram-front text-primary shrink-0">
+                                    <rect width="16" height="16" x="4" y="3" rx="2"></rect>
+                                    <path d="M4 11h16"></path>
+                                    <path d="M12 3v8"></path>
+                                    <path d="m8 19-2 3"></path>
+                                    <path d="m18 22-2-3"></path>
+                                    <path d="M8 15h.01"></path>
+                                    <path d="M16 15h.01"></path>
+                                </svg>
+                                <div>
+                                    <p class="text-foreground font-bold text-sm mb-1">
+                                        Full Multi-Scale Layout Access
+                                    </p>
+                                    <p class="text-foreground/60 text-sm">
+                                        Run your trains across our HO Scale Kitsap Western, N Scale NTRAK,
+                                        and S/O scale layouts.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- 2. Family / Newcomer Appeal -->
+                            <div class="flex items-start gap-4 border-l-2 border-primary/40 pl-5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-gauge text-primary shrink-0">
+                                    <path d="m12 14 4-4"></path>
+                                    <path d="M3.34 19a10 10 0 1 1 17.32 0"></path>
+                                </svg>
+                                <div>
+                                    <p class="text-foreground font-bold text-sm mb-1">
+                                        Hands-On Fun for Young Engineers
+                                    </p>
+                                    <p class="text-foreground/60 text-sm">
+                                        Kids can take the throttle and drive real model trains on our
+                                        dedicated Young Engineers layout.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- 3. Skill Building -->
+                            <div class="flex items-start gap-4 border-l-2 border-primary/40 pl-5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-wrench text-primary shrink-0">
+                                    <path
+                                        d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                                    </path>
+                                </svg>
+                                <div>
+                                    <p class="text-foreground font-bold text-sm mb-1">
+                                        Clinics &amp; Skill Building for All Ages
+                                    </p>
+                                    <p class="text-foreground/60 text-sm">
+                                        Learn everything from rolling stock maintenance to laying track
+                                        and building custom modules.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- 4. Authority & Resources -->
+                            <div class="flex items-start gap-4 border-l-2 border-primary/40 pl-5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-book-open text-primary shrink-0">
+                                    <path d="M12 7v14"></path>
+                                    <path
+                                        d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z">
+                                    </path>
+                                </svg>
+                                <div>
+                                    <p class="text-foreground font-bold text-sm mb-1">
+                                        MMR Mentorship &amp; Member Library
+                                    </p>
+                                    <p class="text-foreground/60 text-sm">
+                                        Trade tips with our Master Model Railroaders and browse a full
+                                        library of Model Railroader magazines and reference books.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- 5. Community & Activity -->
+                            <div class="flex items-start gap-4 border-l-2 border-primary/40 pl-5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-calendar text-primary shrink-0">
+                                    <path d="M8 2v4"></path>
+                                    <path d="M16 2v4"></path>
+                                    <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                                    <path d="M3 10h18"></path>
+                                </svg>
+                                <div>
+                                    <p class="text-foreground font-bold text-sm mb-1">
+                                        Regular Meets, Open Houses &amp; Events
+                                    </p>
+                                    <p class="text-foreground/60 text-sm">
+                                        Join our Thursday and Saturday open houses, 2nd-Saturday social
+                                        gatherings, and annual January banquet.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- 6. Location / Frictionless Access -->
+                            <div class="flex items-start gap-4 border-l-2 border-primary/40 pl-5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-map-pin text-primary shrink-0">
+                                    <path
+                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                    </path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <div>
+                                    <p class="text-foreground font-bold text-sm mb-1">
+                                        Convenient Kitsap Mall Clubhouse
+                                    </p>
+                                    <p class="text-foreground/60 text-sm">
+                                        Visit our permanent space inside Kitsap Mall—across from H&amp;M,
+                                        near JCPenney and Barnes &amp; Noble.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer id="contact" class="bg-[hsl(var(--bnmr-footer))] border-t border-primary/30">
+            <div class="h-1 w-full bg-primary"></div>
+            <div class="container mx-auto px-4 py-12">
+                <div class="bnmr-footer-grid">
+                    <div class="flex flex-col gap-4">
+                        <a class="inline-block" href="#home" data-discover="true"><img
+                                alt="BNMR — Bremerton Northern Model Railroad"
+                                class="block h-auto max-h-10 w-auto max-w-[180px] object-contain"
+                                src="assets/images/Gemini_Generated_Image_oi6cuooi6cuooi6c.jpg" /></a>
+                        <p class="text-foreground/60 text-sm leading-relaxed max-w-xs">
+                            A PNW-themed model railroad club welcoming hobbyists of all
+                            ages and skill levels on the Kitsap Peninsula.
+                        </p>
+                        <div class="flex items-center gap-3 mt-1">
+                            <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer"
+                                aria-label="Facebook"
+                                class="p-2 text-foreground/50 hover:text-primary transition-colors"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-facebook">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg></a><a href="https://youtube.com/" target="_blank" rel="noopener noreferrer"
+                                aria-label="YouTube"
+                                class="p-2 text-foreground/50 hover:text-primary transition-colors"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-youtube">
+                                    <path
+                                        d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17">
+                                    </path>
+                                    <path d="m10 15 5-3-5-3z"></path>
+                                </svg></a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-primary text-xs font-bold tracking-widest uppercase mb-4">
+                            Navigation
+                        </h3>
+                        <ul class="bnmr-footer-nav">
+                            <li>
+                                <a class="text-foreground/60 hover:text-primary text-sm transition-colors duration-150"
+                                    href="#home" data-discover="true">Home</a>
+                            </li>
+                            <li>
+                                <a class="text-foreground/60 hover:text-primary text-sm transition-colors duration-150"
+                                    href="#about" data-discover="true">About</a>
+                            </li>
+                            <li>
+                                <a class="text-foreground/60 hover:text-primary text-sm transition-colors duration-150"
+                                    href="#gallery" data-discover="true">Gallery</a>
+                            </li>
+                            <li>
+                                <a class="text-foreground/60 hover:text-primary text-sm transition-colors duration-150"
+                                    href="#events" data-discover="true">Events</a>
+                            </li>
+                            <li>
+                                <a class="text-foreground/60 hover:text-primary text-sm transition-colors duration-150"
+                                    href="#membership" data-discover="true">Membership</a>
+                            </li>
+                            <li>
+                                <a class="text-foreground/60 hover:text-primary text-sm transition-colors duration-150"
+                                    href="#contact" data-discover="true">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-primary text-xs font-bold tracking-widest uppercase mb-4">
+                            Find Us
+                        </h3>
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start gap-2 text-foreground/60 text-sm">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-map-pin text-primary mt-0.5 shrink-0">
+                                    <path
+                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                    </path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg><span class="whitespace-nowrap"><a href="https://www.shopkitsapmall.com/"
+                                        target="_blank" rel="noopener noreferrer"
+                                        class="hover:text-primary transition-colors">Kitsap
+                                        Mall</a>, Suite
+                                    F01<br />Silverdale, WA<br />Kitsap Peninsula</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-foreground/60 text-sm">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-mail text-primary shrink-0">
+                                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg><a href="mailto:president@bnmrr.org"
+                                    class="hover:text-primary transition-colors">president@bnmrr.org</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="mt-10 pt-6 border-t border-foreground/10 flex flex-col md:flex-row justify-between items-center gap-3">
+                    <p class="text-foreground/40 text-xs">
+                        © 2026 Bremerton Northern Model Railroad. All rights reserved.
+                    </p>
+                    <p class="text-foreground/30 text-xs">
+                        BNSF is a registered trademark of BNSF Railway Company.
+                        BNMR is an independent 501(c)(7) recreational club.
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div id="gallery-lightbox" class="bnmr-lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button type="button" class="bnmr-lightbox-close" aria-label="Close image preview">
+            &times;
+        </button>
+        <img src="" alt="" />
+    </div>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
